@@ -1,0 +1,12 @@
+{
+  "name": "youtube2mp3",
+  "outputfilename": "youtube2mp3",
+  "frontend:install": "",
+  "frontend:build": "",
+  "frontend:dev:watcher": "",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "Rick Wang",
+    "email": "rick7712@gmail.com"
+  }
+}
